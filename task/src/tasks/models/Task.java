@@ -1,10 +1,14 @@
 package tasks.models; //ruta de la clase 
 
 public class Task { //clase que siempre es publica 
-    // atributos 
+    // atributos - atributos 
     private String name;
     private String description;
     private Boolean status;
+    
+    //Constructor vacio 
+    public Task(){}
+
     //constructor con parametros 
     public Task(String name, String description, Boolean status){
         this.name= name; //asignacion 
